@@ -39,3 +39,8 @@ footer {
   bottom: 0px;
   width: 100%;
 }
+
+#playAgain-button{
+  background: yellowgreen;
+  font-weight: bold;
+}
