@@ -100,7 +100,7 @@ function scoreBoard(result) {
 }
 
 function endGame() {
-  if (playerScore === 5 || computerScore === 5) {
+  if (playerScore === maxRounds || computerScore === maxRounds) {
     return true;
   } else {
   return false;
@@ -111,9 +111,9 @@ function whoWon() {
   if (endGame()) {
     document.getElementById('playAgain-button').style.display = 'inline-block';
     if (playerScore === maxRounds) {
-      message.innerText = 'Player is the Winner! Congratulations!'
+      message.innerText = 'Player is the Winner! Congratulations!';
     } else {
-      message.innerText = 'Computer is the Winner! You Lose!'
+      message.innerText = 'Computer is the Winner! You Lose!';
     }
   }
 }
